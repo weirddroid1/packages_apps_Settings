@@ -34,11 +34,6 @@
     <string name="aicpextras_summary">ROM customization</string>
      <string name="menu_key_ae" translatable="false">top_level_ae</string>
 
-    <!-- Per-app volume -->
-    <string name="app_volume">App volume</string>
-    <string name="app_volume_title">Per-app volume control</string>
-    <string name="app_volume_summary">Show per-app volume button into volume dialog</string>
-
     <!-- Private DNS -->
     <string name="private_dns_mode_adguard" translatable="false">AdGuard (CT)</string>
     <string name="private_dns_hostname_adguard" translatable="false">dns.adguard.com</string>
